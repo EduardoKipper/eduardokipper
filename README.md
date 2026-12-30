@@ -1,88 +1,39 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+<p align="right"><b>Português</b> · <a href="README.en.md">English</a></p>
 
-###
+<a href="https://edukipper.dev"><img src="assets/banner-pt.webp" width="100%" alt="Eduardo Kipper, Desenvolvedor Full Stack. Faço apps, automações e sistemas de ponta a ponta, do banco de dados à tela. Florianópolis, SC."></a>
 
-<p align="left">My name is Eduardo Kipper and I'm a Software Analyst, Developer, and Web-Designer, from Brazil (Florianópolis-SC)</p>
+<a href="https://edukipper.dev"><img src="assets/botao-portfolio-pt.webp" height="48" alt="Ver portfólio"></a>
 
-###
+[Baixar currículo](https://edukipper.dev/curriculo-eduardo-kipper.pdf) · [LinkedIn](https://www.linkedin.com/in/eduardo-kipper) · [WhatsApp](https://wa.me/5548996994413?text=Ol%C3%A1%2C%20Eduardo%21%20Vi%20seu%20perfil%20no%20GitHub%20e%20gostaria%20de%20conversar.) · [E-mail](mailto:eduardo.k.rubio@gmail.com)
 
-<h2 align="left">About me</h2>
+## Um pé no financeiro, dez dedos no teclado
 
-###
+Trabalho na Rede Andrade desde 2024, como Analista Financeiro e Tech Lead. Faço sistemas web, aplicativos e automações, e lidero tecnicamente uma equipe de 6 pessoas.
 
-<p align="left">✨ I'm Coding since 2022<br>📚 I'm currently learning Julia<br>🎲 Fun fact: I love Pokemon and made a pokedex app called Pika Pika</p>
+- Procuro onde o problema começa. Nem sempre é onde ele aparece.
+- Escrevo a especificação antes do código. Apagar frase é mais barato.
+- Automatizo o que se repete, antes que vire tradição.
 
-###
+## Projetos em destaque
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=eduardokipper&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=eduardokipper&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+- [**HUNIT Control**](https://edukipper.dev/projetos/hunit-control/)<br>Mostra quais reservas pagas com cartão virtual ainda não foram cobradas e guarda a prova de cada cobrança.<br><i>Cobranças pendentes recuperadas.</i>
+- [**Sistema interno de arquivos e comunicação**](https://edukipper.dev/projetos/sistema-interno-arquivos-comunicacao/)<br>Reúne acessos, cadastros, arquivos e comunicação em um só lugar, com aplicativo móvel.<br><i>Equipe de 6 pessoas sob liderança técnica.</i>
+- [**Automação Hotelbeds**](https://edukipper.dev/projetos/automacao-hotelbeds/)<br>Automatiza lançamentos financeiros.<br><i>Menos trabalho manual.</i>
 
-###
+O código desses projetos fica na empresa. O do meu site é aberto: [portfoly](https://github.com/EduardoKipper/portfoly). [Ver todos os projetos](https://edukipper.dev/projetos/)
 
-<h2 align="left">I code and work with</h2>
+## Inventário de tecnologias, sem poções
 
-###
+- **Front-end**: React, Next.js, Vue/Vuetify, TypeScript, JavaScript
+- **Back-end**: Python, Node.js, APIs REST, Microsserviços
+- **Mobile**: React Native, Expo
+- **Dados**: Power BI, PostgreSQL, Redis
+- **Infraestrutura e qualidade**: Docker, Cloud, Observabilidade, Testes unitários, Git
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-</div>
+## Fora do trabalho
 
-###
+Toco piano, viro arqueiro furtivo em RPG e conserto o trânsito de cidades que não existem. [Ler a história (é curta)](https://edukipper.dev/sobre/)
 
-<h2 align="left">Used, Learned and Learning</h2>
+## Pode começar com um oi
 
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/julia/julia-original.svg" height="40" alt="julia logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-</div>
-
-###
-
-<h2 align="left">Contact me</h2>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/eduardo-kipper-3451771a4/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://api.whatsapp.com/send?phone=5548996994413&text=Ol%C3%A1%20Eduardo,%20me%20interessei%20pelo%20seu%20perfil%20e%20gostaria%20de%20entrar%20em%20contato%20para%20mais%20informa%C3%A7%C3%B5es." target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"  />
-  </a>
-  <a href="eduardo.k.rubio@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-</div>
-
-###
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/eduardokipper/count.svg?"  />
-</div>
-
-###
+Procuro vaga full stack, pleno ou sênior, remota ou em Florianópolis. Se alguma tarefa se repete todo dia na sua equipe, já temos assunto.
